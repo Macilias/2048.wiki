@@ -1,4 +1,7 @@
-Welcome to the 2048 wiki!
+# Welcome to the 2048 wiki!
+
+You can run the game by calling:
+## mvn package exec:java
 
 All you need to play this game is a:
 1. JAVA 1.8.0_45 jdk and
