@@ -5,6 +5,7 @@ All you need to play this game is a:
 2. Maven 3.3.3
 
 The Game has by now a simple ASCII Interface wich looks like that:
+
     `|---------------------------|`
     `|    0 |    0 |    0 |    0 |`
     `|---------------------------|`
