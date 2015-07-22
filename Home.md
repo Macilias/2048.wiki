@@ -19,7 +19,7 @@ The Game has by now a simple ASCII Interface wich looks like that:
 The goal is to reach 2048 by adding equal ties. This can be done by
 moving all ties with 'a' (left), 'd' (right), 'w' (up) and 's' (down).
 
-Of course you are free to add your own fancy by using the privided interface:
+Of course you are free to add your own fancy UI by using the privided interface:
 
 public interface Game {
 
